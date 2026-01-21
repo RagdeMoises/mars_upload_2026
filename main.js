@@ -17,9 +17,9 @@ document.addEventListener('DOMContentLoaded', function () {
     const notificationContainer = document.getElementById('notificationContainer');
 
     // Manejar el arrastrar y soltar para Excel
-    setupDragAndDrop(excelDropzone, excelInput, (file) => {
-        updateFileInfo(file, excelFileInfo);
-    });
+    // setupDragAndDrop(excelDropzone, excelInput, (file) => {
+    //     updateFileInfo(file, excelFileInfo);
+    // });
 
     excelInput.addEventListener('change', () => {
         if (excelInput.files.length) {
